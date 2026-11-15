@@ -1,0 +1,8 @@
+<h1>Supprimer le produit</h1>
+<form method="post">
+    {% csrf_token %}
+   
+    <p> vous sure de vouloir supprimer ce produit ? </p> <strong> {{ object.nom }}</strong>
+     <button type="submit">oui supprimer</button>
+     <a href="{% url 'produits:produits_liste' object.id %}">Annuler</a>
+</form>

@@ -1,0 +1,24 @@
+{% extends "cours/base.html" %}
+
+{% block title %} Suppression de cours {% endblock title %}
+
+{% block content %}
+{% include "cours/navbar.html" %}
+    <div class="container">
+    <h2>Suppression de cours</h2>
+    
+    <!-- On utilise la variable 'message' envoyée par ta vue -->
+    <p>{{ message }}</p>
+    
+    <!-- On affiche le nom du cours à supprimer -->
+    <p><strong>{{ cours.nom }}</strong></p>
+
+    <!-- Le formulaire POST indispensable pour valider la suppression -->
+    <form method="POST">
+        {% csrf_token %}
+        <button type="submit" style="background-color: red; color: white;">Oui, supprimer</button>
+        <a href="{% url 'liste_cours' %}">Annuler</a>
+    </form>
+</div>
+
+{% endblock content %}

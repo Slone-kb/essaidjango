@@ -27,6 +27,8 @@ DEBUG = True
 
 ALLOWED_HOSTS = []
 
+# librairy Django bootstrap
+
 
 # Application definition
 
@@ -37,8 +39,13 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+
+    # librairy Django bootstrap
+    'django_bootstrap5',
+
     'produits',
     'pages',
+    'cours',
     
 
 ]

@@ -1,0 +1,9 @@
+<h1> Creation de Produits </h1>
+<form method="post">
+  {% csrf_token %}
+  {{ form.as_p }}
+  {{ form.errors }}
+
+  <button type="submit"> Creer le produit </button>
+
+</form>

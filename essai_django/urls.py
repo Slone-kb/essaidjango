@@ -18,12 +18,16 @@ Including another URLconf
 
 from django.contrib import admin
 from django.urls import include, path
+import cours
 from pages import  views
+import produits
 
 
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path("",  include( "pages.urls")),
+    path("",  include( "pages.urls")), # rend la route accessible directement a la racine
+    path('cours/', include("cours.urls")),
+    path('produits/', include("produits.urls")),
    
 ]

@@ -1,0 +1,6 @@
+<h1>Mise à jour du Produit</h1>
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Mettre à jour</button>
+</form>
