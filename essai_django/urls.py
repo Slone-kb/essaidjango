@@ -31,3 +31,4 @@ urlpatterns = [
     path('produits/', include("produits.urls")),
    
 ]
+ 

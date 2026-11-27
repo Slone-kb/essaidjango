@@ -9,3 +9,6 @@ class Produits(models.Model):
     prix=models.DecimalField(max_digits=10, decimal_places=2)
     active=models.BooleanField()
     live=models.BooleanField()
+
+    def __str__(self):
+        return self.nom
