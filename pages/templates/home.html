@@ -1,4 +1,5 @@
 {% extends 'base.html' %}
+{% load static %}
 
 {% block title %} home {% endblock %}
 
@@ -16,6 +17,7 @@
      {% if request.user.username == "slone" %}
 
      <h1>Bienvenue Slone </h1>
+     <img src="{% static 'image/tardi.jpeg' %}" alt="tardi" width="60%" height="200px">
 
      {% for i in liste1 %}
       <li>{{ forloop.counter }} - {{ i }} </li>
